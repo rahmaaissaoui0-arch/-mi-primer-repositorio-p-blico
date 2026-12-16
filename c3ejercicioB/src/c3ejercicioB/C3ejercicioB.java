@@ -31,7 +31,7 @@ public class C3ejercicioB {
 					}
 				}
 			} else { System.out.println("Tus números son inválidos.");
-			System.out.println("hola");
+			System.out.println("hola todos");
 
 			}
 		}
